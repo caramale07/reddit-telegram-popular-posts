@@ -1,0 +1,19 @@
+[Unit]
+Description=Reddit-Telegram Popular Posts Bot
+After=network.target
+
+[Service]
+Type=simple
+User=YOUR_USERNAME
+WorkingDirectory=/path/to/reddit-telegram-popular-posts
+Environment="PATH=/path/to/reddit-telegram-popular-posts/venv/bin"
+ExecStart=/path/to/reddit-telegram-popular-posts/venv/bin/python main.py
+Restart=always
+RestartSec=10
+
+# Logging
+StandardOutput=append:/path/to/reddit-telegram-popular-posts/logs/service.log
+StandardError=append:/path/to/reddit-telegram-popular-posts/logs/service-error.log
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,50 @@
+# Git
+.git
+.gitignore
+.github
+
+# Python
+__pycache__
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+
+# Environment
+.env
+
+# Data and logs (will be mounted as volumes)
+data/
+logs/
+*.db
+*.sqlite
+*.log
+
+# Documentation
+*.md
+LICENSE
+
+# Scripts
+setup.sh
+setup.bat
+test_setup.py
+reddit-telegram-bot.service
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.yml
+Dockerfile
+.dockerignore

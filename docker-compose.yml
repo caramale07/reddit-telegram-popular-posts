@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  reddit-telegram-bot:
+    build: .
+    container_name: reddit-telegram-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      # Persist database across container restarts
+      - ./data:/app/data
+      # Persist logs
+      - ./logs:/app/logs
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
